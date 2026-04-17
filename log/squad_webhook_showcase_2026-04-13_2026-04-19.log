@@ -1,0 +1,853 @@
+[2026-04-17 23:17:06] [INFO] showcase data store initialized
+[2026-04-17 23:17:06] [INFO] 服务启动 (Showcase Demo)
+[2026-04-17 23:17:06] [INFO] API URL: https://demo.squad.example
+[2026-04-17 23:17:06] [INFO] Environment detection: showcase mode with local demo fixtures
+[2026-04-17 23:17:06] [INFO] Log file: D:\ProjectOfBPM\squadco_api\webhook_shower\log\squad_webhook_showcase_2026-04-13_2026-04-19.log
+[2026-04-17 23:17:06] [INFO] showcase data store closed
+[2026-04-17 23:17:18] [INFO] showcase data store initialized
+[2026-04-17 23:17:18] [INFO] 服务启动 (Showcase Demo)
+[2026-04-17 23:17:18] [INFO] API URL: https://demo.squad.example
+[2026-04-17 23:17:18] [INFO] Environment detection: showcase mode with local demo fixtures
+[2026-04-17 23:17:18] [INFO] Log file: D:\ProjectOfBPM\squadco_api\webhook_shower\log\squad_webhook_showcase_2026-04-13_2026-04-19.log
+[2026-04-17 23:17:18] [MISSED] starting showcase missed webhook scan
+[2026-04-17 23:17:18] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:17:18] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:17:18] [INFO] demo statement inserted: id=1001 reference=REF-DEMO-MISSED-1001
+[2026-04-17 23:17:18] [FORM] showcase form data:
+[2026-04-17 23:17:18] {
+[2026-04-17 23:17:18]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:17:18]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:17:18]   "currency_name": "NGN",
+[2026-04-17 23:17:18]   "currency_code": "NGN",
+[2026-04-17 23:17:18]   "pay_bank_account": "30***21",
+[2026-04-17 23:17:18]   "payment_amount": "25000.0",
+[2026-04-17 23:17:18]   "foreign_cny_amount": "25000.0",
+[2026-04-17 23:17:18]   "remark": "fee charged 20.0",
+[2026-04-17 23:17:18]   "resume": "Normal Receipt",
+[2026-04-17 23:17:18]   "payment_type": "1",
+[2026-04-17 23:17:18]   "type": 0,
+[2026-04-17 23:17:18]   "account_balance": "0.0",
+[2026-04-17 23:17:18]   "pay_bank": "058",
+[2026-04-17 23:17:18]   "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:17:18]   "customer_code": "SOK0014",
+[2026-04-17 23:17:18]   "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:17:18]   "customer_area_code": "SOK",
+[2026-04-17 23:17:18]   "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:17:18]   "area_code": "SOK",
+[2026-04-17 23:17:18]   "area_name": "Lagos Mainland",
+[2026-04-17 23:17:18]   "subject_code": "110138",
+[2026-04-17 23:17:18]   "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:17:18]   "exchange_rate": "1.0"
+[2026-04-17 23:17:18] }
+[2026-04-17 23:17:18] [WORKFLOW] showcase payload:
+[2026-04-17 23:17:18] {
+[2026-04-17 23:17:18]   "zerocloud_data": {
+[2026-04-17 23:17:18]     "sd_payment_m": [
+[2026-04-17 23:17:18]       {
+[2026-04-17 23:17:18]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:17:18]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:17:18]         "currency_name": "NGN",
+[2026-04-17 23:17:18]         "currency_code": "NGN",
+[2026-04-17 23:17:18]         "pay_bank_account": "30***21",
+[2026-04-17 23:17:18]         "payment_amount": "25000.0",
+[2026-04-17 23:17:18]         "foreign_cny_amount": "25000.0",
+[2026-04-17 23:17:18]         "remark": "fee charged 20.0",
+[2026-04-17 23:17:18]         "resume": "Normal Receipt",
+[2026-04-17 23:17:18]         "payment_type": "1",
+[2026-04-17 23:17:18]         "type": 0,
+[2026-04-17 23:17:18]         "account_balance": "0.0",
+[2026-04-17 23:17:18]         "pay_bank": "058",
+[2026-04-17 23:17:18]         "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:17:18]         "customer_code": "SOK0014",
+[2026-04-17 23:17:18]         "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:17:18]         "customer_area_code": "SOK",
+[2026-04-17 23:17:18]         "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:17:18]         "area_code": "SOK",
+[2026-04-17 23:17:18]         "area_name": "Lagos Mainland",
+[2026-04-17 23:17:18]         "subject_code": "110138",
+[2026-04-17 23:17:18]         "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:17:18]         "exchange_rate": "1.0"
+[2026-04-17 23:17:18]       }
+[2026-04-17 23:17:18]     ],
+[2026-04-17 23:17:18]     "sd_payment_t1": [
+[2026-04-17 23:17:18]       {
+[2026-04-17 23:17:18]         "user_name": "Showcase Treasury Lead",
+[2026-04-17 23:17:18]         "ou_role_code": "TREASURY_LEAD"
+[2026-04-17 23:17:18]       },
+[2026-04-17 23:17:18]       {
+[2026-04-17 23:17:18]         "user_name": "Showcase Finance Manager",
+[2026-04-17 23:17:18]         "ou_role_code": "FINANCE_MANAGER"
+[2026-04-17 23:17:18]       }
+[2026-04-17 23:17:18]     ],
+[2026-04-17 23:17:18]     "sd_payment_t2": [
+[2026-04-17 23:17:18]       {
+[2026-04-17 23:17:18]         "p_name": "General Accountant",
+[2026-04-17 23:17:18]         "p_account": "ACC-1001"
+[2026-04-17 23:17:18]       }
+[2026-04-17 23:17:18]     ]
+[2026-04-17 23:17:18]   }
+[2026-04-17 23:17:18] }
+[2026-04-17 23:17:18] [WORKFLOW] showcase response:
+[2026-04-17 23:17:18] {
+[2026-04-17 23:17:18]   "success": true,
+[2026-04-17 23:17:18]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:17:18]   "data": {
+[2026-04-17 23:17:18]     "instanceId": "70353214-8905-402d-b1a6-a40aec1be964",
+[2026-04-17 23:17:18]     "serialNum": "WF-SHOW-0501",
+[2026-04-17 23:17:18]     "customerCode": "SOK0014"
+[2026-04-17 23:17:18]   }
+[2026-04-17 23:17:18] }
+[2026-04-17 23:17:18] [FEE] showcase journal payload:
+[2026-04-17 23:17:18] {
+[2026-04-17 23:17:18]   "InstanceId": "70353214-8905-402d-b1a6-a40aec1be964",
+[2026-04-17 23:17:18]   "AliWorkCode": "WF-SHOW-0501-F",
+[2026-04-17 23:17:18]   "Memo": "Bank Charge - REF-DEMO-MISSED-1001",
+[2026-04-17 23:17:18]   "Lines": [
+[2026-04-17 23:17:18]     {
+[2026-04-17 23:17:18]       "AcctCode": "630001",
+[2026-04-17 23:17:18]       "Debit": "20.0",
+[2026-04-17 23:17:18]       "Credit": "0",
+[2026-04-17 23:17:18]       "ProfitCode": "SOK",
+[2026-04-17 23:17:18]       "U_CardCode": "SOK0014"
+[2026-04-17 23:17:18]     },
+[2026-04-17 23:17:18]     {
+[2026-04-17 23:17:18]       "AcctCode": "110138",
+[2026-04-17 23:17:18]       "Debit": "0",
+[2026-04-17 23:17:18]       "Credit": "20.0",
+[2026-04-17 23:17:18]       "ProfitCode": "SOK",
+[2026-04-17 23:17:18]       "U_CardCode": "SOK0014"
+[2026-04-17 23:17:18]     }
+[2026-04-17 23:17:18]   ]
+[2026-04-17 23:17:18] }
+[2026-04-17 23:17:18] [OK] workflow chain completed: statement=1001
+[2026-04-17 23:17:18] [MISSED] showcase delete REF-DEMO-MISSED-1001: removed=1
+[2026-04-17 23:17:18] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:17:18] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:17:18] [INFO] demo statement inserted: id=1002 reference=REF-DEMO-MISSED-2001
+[2026-04-17 23:17:18] [INFO] showcase data store closed
+[2026-04-17 23:18:21] [INFO] showcase data store initialized
+[2026-04-17 23:18:21] [INFO] 服务启动 (Showcase Demo)
+[2026-04-17 23:18:21] [INFO] API URL: https://demo.squad.example
+[2026-04-17 23:18:21] [INFO] Environment detection: showcase mode with local demo fixtures
+[2026-04-17 23:18:21] [INFO] Log file: D:\ProjectOfBPM\squadco_api\webhook_shower\log\squad_webhook_showcase_2026-04-13_2026-04-19.log
+[2026-04-17 23:18:21] [MISSED] starting showcase missed webhook scan
+[2026-04-17 23:18:21] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:21] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:21] [INFO] demo statement inserted: id=1001 reference=REF-DEMO-MISSED-1001
+[2026-04-17 23:18:22] [REDIRECT] POST
+[2026-04-17 23:18:22] [FORM] showcase form data:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:22]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:22]   "currency_name": "NGN",
+[2026-04-17 23:18:22]   "currency_code": "NGN",
+[2026-04-17 23:18:22]   "pay_bank_account": "30***21",
+[2026-04-17 23:18:22]   "payment_amount": "25000.0",
+[2026-04-17 23:18:22]   "foreign_cny_amount": "25000.0",
+[2026-04-17 23:18:22]   "remark": "fee charged 20.0",
+[2026-04-17 23:18:22]   "resume": "Normal Receipt",
+[2026-04-17 23:18:22]   "payment_type": "1",
+[2026-04-17 23:18:22]   "type": 0,
+[2026-04-17 23:18:22]   "account_balance": "0.0",
+[2026-04-17 23:18:22]   "pay_bank": "058",
+[2026-04-17 23:18:22]   "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:18:22]   "customer_code": "SOK0014",
+[2026-04-17 23:18:22]   "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:18:22]   "customer_area_code": "SOK",
+[2026-04-17 23:18:22]   "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:18:22]   "area_code": "SOK",
+[2026-04-17 23:18:22]   "area_name": "Lagos Mainland",
+[2026-04-17 23:18:22]   "subject_code": "110138",
+[2026-04-17 23:18:22]   "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:18:22]   "exchange_rate": "1.0"
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [WORKFLOW] showcase payload:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "zerocloud_data": {
+[2026-04-17 23:18:22]     "sd_payment_m": [
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:22]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:22]         "currency_name": "NGN",
+[2026-04-17 23:18:22]         "currency_code": "NGN",
+[2026-04-17 23:18:22]         "pay_bank_account": "30***21",
+[2026-04-17 23:18:22]         "payment_amount": "25000.0",
+[2026-04-17 23:18:22]         "foreign_cny_amount": "25000.0",
+[2026-04-17 23:18:22]         "remark": "fee charged 20.0",
+[2026-04-17 23:18:22]         "resume": "Normal Receipt",
+[2026-04-17 23:18:22]         "payment_type": "1",
+[2026-04-17 23:18:22]         "type": 0,
+[2026-04-17 23:18:22]         "account_balance": "0.0",
+[2026-04-17 23:18:22]         "pay_bank": "058",
+[2026-04-17 23:18:22]         "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:18:22]         "customer_code": "SOK0014",
+[2026-04-17 23:18:22]         "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:18:22]         "customer_area_code": "SOK",
+[2026-04-17 23:18:22]         "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:18:22]         "area_code": "SOK",
+[2026-04-17 23:18:22]         "area_name": "Lagos Mainland",
+[2026-04-17 23:18:22]         "subject_code": "110138",
+[2026-04-17 23:18:22]         "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:18:22]         "exchange_rate": "1.0"
+[2026-04-17 23:18:22]       }
+[2026-04-17 23:18:22]     ],
+[2026-04-17 23:18:22]     "sd_payment_t1": [
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "user_name": "Showcase Treasury Lead",
+[2026-04-17 23:18:22]         "ou_role_code": "TREASURY_LEAD"
+[2026-04-17 23:18:22]       },
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "user_name": "Showcase Finance Manager",
+[2026-04-17 23:18:22]         "ou_role_code": "FINANCE_MANAGER"
+[2026-04-17 23:18:22]       }
+[2026-04-17 23:18:22]     ],
+[2026-04-17 23:18:22]     "sd_payment_t2": [
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "p_name": "General Accountant",
+[2026-04-17 23:18:22]         "p_account": "ACC-1001"
+[2026-04-17 23:18:22]       }
+[2026-04-17 23:18:22]     ]
+[2026-04-17 23:18:22]   }
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [WORKFLOW] showcase response:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "success": true,
+[2026-04-17 23:18:22]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:18:22]   "data": {
+[2026-04-17 23:18:22]     "instanceId": "065ce9ed-641d-4e21-866d-a7afff3e13f6",
+[2026-04-17 23:18:22]     "serialNum": "WF-SHOW-0501",
+[2026-04-17 23:18:22]     "customerCode": "SOK0014"
+[2026-04-17 23:18:22]   }
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [FEE] showcase journal payload:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "InstanceId": "065ce9ed-641d-4e21-866d-a7afff3e13f6",
+[2026-04-17 23:18:22]   "AliWorkCode": "WF-SHOW-0501-F",
+[2026-04-17 23:18:22]   "Memo": "Bank Charge - REF-DEMO-MISSED-1001",
+[2026-04-17 23:18:22]   "Lines": [
+[2026-04-17 23:18:22]     {
+[2026-04-17 23:18:22]       "AcctCode": "630001",
+[2026-04-17 23:18:22]       "Debit": "20.0",
+[2026-04-17 23:18:22]       "Credit": "0",
+[2026-04-17 23:18:22]       "ProfitCode": "SOK",
+[2026-04-17 23:18:22]       "U_CardCode": "SOK0014"
+[2026-04-17 23:18:22]     },
+[2026-04-17 23:18:22]     {
+[2026-04-17 23:18:22]       "AcctCode": "110138",
+[2026-04-17 23:18:22]       "Debit": "0",
+[2026-04-17 23:18:22]       "Credit": "20.0",
+[2026-04-17 23:18:22]       "ProfitCode": "SOK",
+[2026-04-17 23:18:22]       "U_CardCode": "SOK0014"
+[2026-04-17 23:18:22]     }
+[2026-04-17 23:18:22]   ]
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [OK] workflow chain completed: statement=1001
+[2026-04-17 23:18:22] [MISSED] showcase delete REF-DEMO-MISSED-1001: removed=1
+[2026-04-17 23:18:22] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:22] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:22] [INFO] demo statement inserted: id=1002 reference=REF-DEMO-MISSED-2001
+[2026-04-17 23:18:22] [REDIRECT] Data:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "x": 1
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [FORM] showcase form data:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:22]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:22]   "currency_name": "NGN",
+[2026-04-17 23:18:22]   "currency_code": "NGN",
+[2026-04-17 23:18:22]   "pay_bank_account": "30***57",
+[2026-04-17 23:18:22]   "payment_amount": "8100.0",
+[2026-04-17 23:18:22]   "foreign_cny_amount": "8100.0",
+[2026-04-17 23:18:22]   "remark": "",
+[2026-04-17 23:18:22]   "resume": "Normal Receipt",
+[2026-04-17 23:18:22]   "payment_type": "1",
+[2026-04-17 23:18:22]   "type": 0,
+[2026-04-17 23:18:22]   "account_balance": "0.0",
+[2026-04-17 23:18:22]   "pay_bank": "058",
+[2026-04-17 23:18:22]   "serial_number": "REF-DEMO-MISSED-2001",
+[2026-04-17 23:18:22]   "customer_code": "KAN0001",
+[2026-04-17 23:18:22]   "customer_name": "KAN-ALPHA FARM PRODUCE",
+[2026-04-17 23:18:22]   "customer_area_code": "KAN",
+[2026-04-17 23:18:22]   "customer_area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:22]   "area_code": "KAN",
+[2026-04-17 23:18:22]   "area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:22]   "subject_code": "110245",
+[2026-04-17 23:18:22]   "subject_name": "ZENITH SHOWCASE COLLECTION - 30***57",
+[2026-04-17 23:18:22]   "exchange_rate": "1.0"
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [WORKFLOW] showcase payload:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "zerocloud_data": {
+[2026-04-17 23:18:22]     "sd_payment_m": [
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:22]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:22]         "currency_name": "NGN",
+[2026-04-17 23:18:22]         "currency_code": "NGN",
+[2026-04-17 23:18:22]         "pay_bank_account": "30***57",
+[2026-04-17 23:18:22]         "payment_amount": "8100.0",
+[2026-04-17 23:18:22]         "foreign_cny_amount": "8100.0",
+[2026-04-17 23:18:22]         "remark": "",
+[2026-04-17 23:18:22]         "resume": "Normal Receipt",
+[2026-04-17 23:18:22]         "payment_type": "1",
+[2026-04-17 23:18:22]         "type": 0,
+[2026-04-17 23:18:22]         "account_balance": "0.0",
+[2026-04-17 23:18:22]         "pay_bank": "058",
+[2026-04-17 23:18:22]         "serial_number": "REF-DEMO-MISSED-2001",
+[2026-04-17 23:18:22]         "customer_code": "KAN0001",
+[2026-04-17 23:18:22]         "customer_name": "KAN-ALPHA FARM PRODUCE",
+[2026-04-17 23:18:22]         "customer_area_code": "KAN",
+[2026-04-17 23:18:22]         "customer_area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:22]         "area_code": "KAN",
+[2026-04-17 23:18:22]         "area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:22]         "subject_code": "110245",
+[2026-04-17 23:18:22]         "subject_name": "ZENITH SHOWCASE COLLECTION - 30***57",
+[2026-04-17 23:18:22]         "exchange_rate": "1.0"
+[2026-04-17 23:18:22]       }
+[2026-04-17 23:18:22]     ],
+[2026-04-17 23:18:22]     "sd_payment_t1": [
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "user_name": "Regional Controller",
+[2026-04-17 23:18:22]         "ou_role_code": "REGIONAL_CONTROLLER"
+[2026-04-17 23:18:22]       }
+[2026-04-17 23:18:22]     ],
+[2026-04-17 23:18:22]     "sd_payment_t2": [
+[2026-04-17 23:18:22]       {
+[2026-04-17 23:18:22]         "p_name": "Receivables Accountant",
+[2026-04-17 23:18:22]         "p_account": "ACC-2042"
+[2026-04-17 23:18:22]       }
+[2026-04-17 23:18:22]     ]
+[2026-04-17 23:18:22]   }
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [WORKFLOW] showcase response:
+[2026-04-17 23:18:22] {
+[2026-04-17 23:18:22]   "success": true,
+[2026-04-17 23:18:22]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:18:22]   "data": {
+[2026-04-17 23:18:22]     "instanceId": "62a65406-2cd3-4f79-97c8-37edaf62454a",
+[2026-04-17 23:18:22]     "serialNum": "WF-SHOW-0502",
+[2026-04-17 23:18:22]     "customerCode": "KAN0001"
+[2026-04-17 23:18:22]   }
+[2026-04-17 23:18:22] }
+[2026-04-17 23:18:22] [OK] workflow chain completed: statement=1002
+[2026-04-17 23:18:22] [MISSED] showcase delete REF-DEMO-MISSED-2001: removed=1
+[2026-04-17 23:18:22] [MISSED] showcase webhook/logs for key demo_p*** -> 0 record(s)
+[2026-04-17 23:18:22] [MISSED] key demo_p*** -> 0 record(s)
+[2026-04-17 23:18:22] [MISSED] showcase scan completed, total records=2
+[2026-04-17 23:18:22] [INFO] showcase data store closed
+[2026-04-17 23:18:44] [INFO] showcase data store initialized
+[2026-04-17 23:18:44] [INFO] demo statement inserted: id=1001 reference=REF-DEMO-WEBHOOK-3001
+[2026-04-17 23:18:44] [FORM] showcase form data:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:44]   "payment_date": "2026-04-17 00:00:00",
+[2026-04-17 23:18:44]   "currency_name": "NGN",
+[2026-04-17 23:18:44]   "currency_code": "NGN",
+[2026-04-17 23:18:44]   "pay_bank_account": "30***21",
+[2026-04-17 23:18:44]   "payment_amount": "12500.0",
+[2026-04-17 23:18:44]   "foreign_cny_amount": "12500.0",
+[2026-04-17 23:18:44]   "remark": "fee charged 20.0",
+[2026-04-17 23:18:44]   "resume": "Normal Receipt",
+[2026-04-17 23:18:44]   "payment_type": "1",
+[2026-04-17 23:18:44]   "type": 0,
+[2026-04-17 23:18:44]   "account_balance": "0.0",
+[2026-04-17 23:18:44]   "pay_bank": "058",
+[2026-04-17 23:18:44]   "serial_number": "REF-DEMO-WEBHOOK-3001",
+[2026-04-17 23:18:44]   "customer_code": "SOK0014",
+[2026-04-17 23:18:44]   "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:18:44]   "customer_area_code": "SOK",
+[2026-04-17 23:18:44]   "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]   "area_code": "SOK",
+[2026-04-17 23:18:44]   "area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]   "subject_code": "110138",
+[2026-04-17 23:18:44]   "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:18:44]   "exchange_rate": "1.0"
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [WORKFLOW] showcase payload:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "zerocloud_data": {
+[2026-04-17 23:18:44]     "sd_payment_m": [
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:44]         "payment_date": "2026-04-17 00:00:00",
+[2026-04-17 23:18:44]         "currency_name": "NGN",
+[2026-04-17 23:18:44]         "currency_code": "NGN",
+[2026-04-17 23:18:44]         "pay_bank_account": "30***21",
+[2026-04-17 23:18:44]         "payment_amount": "12500.0",
+[2026-04-17 23:18:44]         "foreign_cny_amount": "12500.0",
+[2026-04-17 23:18:44]         "remark": "fee charged 20.0",
+[2026-04-17 23:18:44]         "resume": "Normal Receipt",
+[2026-04-17 23:18:44]         "payment_type": "1",
+[2026-04-17 23:18:44]         "type": 0,
+[2026-04-17 23:18:44]         "account_balance": "0.0",
+[2026-04-17 23:18:44]         "pay_bank": "058",
+[2026-04-17 23:18:44]         "serial_number": "REF-DEMO-WEBHOOK-3001",
+[2026-04-17 23:18:44]         "customer_code": "SOK0014",
+[2026-04-17 23:18:44]         "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:18:44]         "customer_area_code": "SOK",
+[2026-04-17 23:18:44]         "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]         "area_code": "SOK",
+[2026-04-17 23:18:44]         "area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]         "subject_code": "110138",
+[2026-04-17 23:18:44]         "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:18:44]         "exchange_rate": "1.0"
+[2026-04-17 23:18:44]       }
+[2026-04-17 23:18:44]     ],
+[2026-04-17 23:18:44]     "sd_payment_t1": [
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "user_name": "Showcase Treasury Lead",
+[2026-04-17 23:18:44]         "ou_role_code": "TREASURY_LEAD"
+[2026-04-17 23:18:44]       },
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "user_name": "Showcase Finance Manager",
+[2026-04-17 23:18:44]         "ou_role_code": "FINANCE_MANAGER"
+[2026-04-17 23:18:44]       }
+[2026-04-17 23:18:44]     ],
+[2026-04-17 23:18:44]     "sd_payment_t2": [
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "p_name": "General Accountant",
+[2026-04-17 23:18:44]         "p_account": "ACC-1001"
+[2026-04-17 23:18:44]       }
+[2026-04-17 23:18:44]     ]
+[2026-04-17 23:18:44]   }
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [WORKFLOW] showcase response:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "success": true,
+[2026-04-17 23:18:44]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:18:44]   "data": {
+[2026-04-17 23:18:44]     "instanceId": "a2b18b3c-6b1a-4c42-953f-0d8d1356c1fe",
+[2026-04-17 23:18:44]     "serialNum": "WF-SHOW-0501",
+[2026-04-17 23:18:44]     "customerCode": "SOK0014"
+[2026-04-17 23:18:44]   }
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [FEE] showcase journal payload:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "InstanceId": "a2b18b3c-6b1a-4c42-953f-0d8d1356c1fe",
+[2026-04-17 23:18:44]   "AliWorkCode": "WF-SHOW-0501-F",
+[2026-04-17 23:18:44]   "Memo": "Bank Charge - REF-DEMO-WEBHOOK-3001",
+[2026-04-17 23:18:44]   "Lines": [
+[2026-04-17 23:18:44]     {
+[2026-04-17 23:18:44]       "AcctCode": "630001",
+[2026-04-17 23:18:44]       "Debit": "20.0",
+[2026-04-17 23:18:44]       "Credit": "0",
+[2026-04-17 23:18:44]       "ProfitCode": "SOK",
+[2026-04-17 23:18:44]       "U_CardCode": "SOK0014"
+[2026-04-17 23:18:44]     },
+[2026-04-17 23:18:44]     {
+[2026-04-17 23:18:44]       "AcctCode": "110138",
+[2026-04-17 23:18:44]       "Debit": "0",
+[2026-04-17 23:18:44]       "Credit": "20.0",
+[2026-04-17 23:18:44]       "ProfitCode": "SOK",
+[2026-04-17 23:18:44]       "U_CardCode": "SOK0014"
+[2026-04-17 23:18:44]     }
+[2026-04-17 23:18:44]   ]
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [OK] workflow chain completed: statement=1001
+[2026-04-17 23:18:44] [MISSED] starting showcase missed webhook scan
+[2026-04-17 23:18:44] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:44] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:44] [INFO] demo statement inserted: id=1002 reference=REF-DEMO-MISSED-1001
+[2026-04-17 23:18:44] [FORM] showcase form data:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:44]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:44]   "currency_name": "NGN",
+[2026-04-17 23:18:44]   "currency_code": "NGN",
+[2026-04-17 23:18:44]   "pay_bank_account": "30***21",
+[2026-04-17 23:18:44]   "payment_amount": "25000.0",
+[2026-04-17 23:18:44]   "foreign_cny_amount": "25000.0",
+[2026-04-17 23:18:44]   "remark": "fee charged 20.0",
+[2026-04-17 23:18:44]   "resume": "Normal Receipt",
+[2026-04-17 23:18:44]   "payment_type": "1",
+[2026-04-17 23:18:44]   "type": 0,
+[2026-04-17 23:18:44]   "account_balance": "0.0",
+[2026-04-17 23:18:44]   "pay_bank": "058",
+[2026-04-17 23:18:44]   "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:18:44]   "customer_code": "SOK0014",
+[2026-04-17 23:18:44]   "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:18:44]   "customer_area_code": "SOK",
+[2026-04-17 23:18:44]   "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]   "area_code": "SOK",
+[2026-04-17 23:18:44]   "area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]   "subject_code": "110138",
+[2026-04-17 23:18:44]   "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:18:44]   "exchange_rate": "1.0"
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [WORKFLOW] showcase payload:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "zerocloud_data": {
+[2026-04-17 23:18:44]     "sd_payment_m": [
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:44]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:44]         "currency_name": "NGN",
+[2026-04-17 23:18:44]         "currency_code": "NGN",
+[2026-04-17 23:18:44]         "pay_bank_account": "30***21",
+[2026-04-17 23:18:44]         "payment_amount": "25000.0",
+[2026-04-17 23:18:44]         "foreign_cny_amount": "25000.0",
+[2026-04-17 23:18:44]         "remark": "fee charged 20.0",
+[2026-04-17 23:18:44]         "resume": "Normal Receipt",
+[2026-04-17 23:18:44]         "payment_type": "1",
+[2026-04-17 23:18:44]         "type": 0,
+[2026-04-17 23:18:44]         "account_balance": "0.0",
+[2026-04-17 23:18:44]         "pay_bank": "058",
+[2026-04-17 23:18:44]         "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:18:44]         "customer_code": "SOK0014",
+[2026-04-17 23:18:44]         "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:18:44]         "customer_area_code": "SOK",
+[2026-04-17 23:18:44]         "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]         "area_code": "SOK",
+[2026-04-17 23:18:44]         "area_name": "Lagos Mainland",
+[2026-04-17 23:18:44]         "subject_code": "110138",
+[2026-04-17 23:18:44]         "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:18:44]         "exchange_rate": "1.0"
+[2026-04-17 23:18:44]       }
+[2026-04-17 23:18:44]     ],
+[2026-04-17 23:18:44]     "sd_payment_t1": [
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "user_name": "Showcase Treasury Lead",
+[2026-04-17 23:18:44]         "ou_role_code": "TREASURY_LEAD"
+[2026-04-17 23:18:44]       },
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "user_name": "Showcase Finance Manager",
+[2026-04-17 23:18:44]         "ou_role_code": "FINANCE_MANAGER"
+[2026-04-17 23:18:44]       }
+[2026-04-17 23:18:44]     ],
+[2026-04-17 23:18:44]     "sd_payment_t2": [
+[2026-04-17 23:18:44]       {
+[2026-04-17 23:18:44]         "p_name": "General Accountant",
+[2026-04-17 23:18:44]         "p_account": "ACC-1001"
+[2026-04-17 23:18:44]       }
+[2026-04-17 23:18:44]     ]
+[2026-04-17 23:18:44]   }
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [WORKFLOW] showcase response:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "success": true,
+[2026-04-17 23:18:44]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:18:44]   "data": {
+[2026-04-17 23:18:44]     "instanceId": "2de6f424-85d5-4a5b-b369-4b0c2d1a0df3",
+[2026-04-17 23:18:44]     "serialNum": "WF-SHOW-0502",
+[2026-04-17 23:18:44]     "customerCode": "SOK0014"
+[2026-04-17 23:18:44]   }
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [FEE] showcase journal payload:
+[2026-04-17 23:18:44] {
+[2026-04-17 23:18:44]   "InstanceId": "2de6f424-85d5-4a5b-b369-4b0c2d1a0df3",
+[2026-04-17 23:18:44]   "AliWorkCode": "WF-SHOW-0502-F",
+[2026-04-17 23:18:44]   "Memo": "Bank Charge - REF-DEMO-MISSED-1001",
+[2026-04-17 23:18:44]   "Lines": [
+[2026-04-17 23:18:44]     {
+[2026-04-17 23:18:44]       "AcctCode": "630001",
+[2026-04-17 23:18:44]       "Debit": "20.0",
+[2026-04-17 23:18:44]       "Credit": "0",
+[2026-04-17 23:18:44]       "ProfitCode": "SOK",
+[2026-04-17 23:18:44]       "U_CardCode": "SOK0014"
+[2026-04-17 23:18:44]     },
+[2026-04-17 23:18:44]     {
+[2026-04-17 23:18:44]       "AcctCode": "110138",
+[2026-04-17 23:18:44]       "Debit": "0",
+[2026-04-17 23:18:44]       "Credit": "20.0",
+[2026-04-17 23:18:44]       "ProfitCode": "SOK",
+[2026-04-17 23:18:44]       "U_CardCode": "SOK0014"
+[2026-04-17 23:18:44]     }
+[2026-04-17 23:18:44]   ]
+[2026-04-17 23:18:44] }
+[2026-04-17 23:18:44] [OK] workflow chain completed: statement=1002
+[2026-04-17 23:18:44] [MISSED] showcase delete REF-DEMO-MISSED-1001: removed=1
+[2026-04-17 23:18:44] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:44] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:18:44] [INFO] demo statement inserted: id=1003 reference=REF-DEMO-MISSED-2001
+[2026-04-17 23:18:45] [FORM] showcase form data:
+[2026-04-17 23:18:45] {
+[2026-04-17 23:18:45]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:45]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:45]   "currency_name": "NGN",
+[2026-04-17 23:18:45]   "currency_code": "NGN",
+[2026-04-17 23:18:45]   "pay_bank_account": "30***57",
+[2026-04-17 23:18:45]   "payment_amount": "8100.0",
+[2026-04-17 23:18:45]   "foreign_cny_amount": "8100.0",
+[2026-04-17 23:18:45]   "remark": "",
+[2026-04-17 23:18:45]   "resume": "Normal Receipt",
+[2026-04-17 23:18:45]   "payment_type": "1",
+[2026-04-17 23:18:45]   "type": 0,
+[2026-04-17 23:18:45]   "account_balance": "0.0",
+[2026-04-17 23:18:45]   "pay_bank": "058",
+[2026-04-17 23:18:45]   "serial_number": "REF-DEMO-MISSED-2001",
+[2026-04-17 23:18:45]   "customer_code": "KAN0001",
+[2026-04-17 23:18:45]   "customer_name": "KAN-ALPHA FARM PRODUCE",
+[2026-04-17 23:18:45]   "customer_area_code": "KAN",
+[2026-04-17 23:18:45]   "customer_area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:45]   "area_code": "KAN",
+[2026-04-17 23:18:45]   "area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:45]   "subject_code": "110245",
+[2026-04-17 23:18:45]   "subject_name": "ZENITH SHOWCASE COLLECTION - 30***57",
+[2026-04-17 23:18:45]   "exchange_rate": "1.0"
+[2026-04-17 23:18:45] }
+[2026-04-17 23:18:45] [WORKFLOW] showcase payload:
+[2026-04-17 23:18:45] {
+[2026-04-17 23:18:45]   "zerocloud_data": {
+[2026-04-17 23:18:45]     "sd_payment_m": [
+[2026-04-17 23:18:45]       {
+[2026-04-17 23:18:45]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:18:45]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:18:45]         "currency_name": "NGN",
+[2026-04-17 23:18:45]         "currency_code": "NGN",
+[2026-04-17 23:18:45]         "pay_bank_account": "30***57",
+[2026-04-17 23:18:45]         "payment_amount": "8100.0",
+[2026-04-17 23:18:45]         "foreign_cny_amount": "8100.0",
+[2026-04-17 23:18:45]         "remark": "",
+[2026-04-17 23:18:45]         "resume": "Normal Receipt",
+[2026-04-17 23:18:45]         "payment_type": "1",
+[2026-04-17 23:18:45]         "type": 0,
+[2026-04-17 23:18:45]         "account_balance": "0.0",
+[2026-04-17 23:18:45]         "pay_bank": "058",
+[2026-04-17 23:18:45]         "serial_number": "REF-DEMO-MISSED-2001",
+[2026-04-17 23:18:45]         "customer_code": "KAN0001",
+[2026-04-17 23:18:45]         "customer_name": "KAN-ALPHA FARM PRODUCE",
+[2026-04-17 23:18:45]         "customer_area_code": "KAN",
+[2026-04-17 23:18:45]         "customer_area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:45]         "area_code": "KAN",
+[2026-04-17 23:18:45]         "area_name": "Kano Industrial Layout",
+[2026-04-17 23:18:45]         "subject_code": "110245",
+[2026-04-17 23:18:45]         "subject_name": "ZENITH SHOWCASE COLLECTION - 30***57",
+[2026-04-17 23:18:45]         "exchange_rate": "1.0"
+[2026-04-17 23:18:45]       }
+[2026-04-17 23:18:45]     ],
+[2026-04-17 23:18:45]     "sd_payment_t1": [
+[2026-04-17 23:18:45]       {
+[2026-04-17 23:18:45]         "user_name": "Regional Controller",
+[2026-04-17 23:18:45]         "ou_role_code": "REGIONAL_CONTROLLER"
+[2026-04-17 23:18:45]       }
+[2026-04-17 23:18:45]     ],
+[2026-04-17 23:18:45]     "sd_payment_t2": [
+[2026-04-17 23:18:45]       {
+[2026-04-17 23:18:45]         "p_name": "Receivables Accountant",
+[2026-04-17 23:18:45]         "p_account": "ACC-2042"
+[2026-04-17 23:18:45]       }
+[2026-04-17 23:18:45]     ]
+[2026-04-17 23:18:45]   }
+[2026-04-17 23:18:45] }
+[2026-04-17 23:18:45] [WORKFLOW] showcase response:
+[2026-04-17 23:18:45] {
+[2026-04-17 23:18:45]   "success": true,
+[2026-04-17 23:18:45]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:18:45]   "data": {
+[2026-04-17 23:18:45]     "instanceId": "2439d5c5-d75f-47fc-be84-ec17f5eb1e78",
+[2026-04-17 23:18:45]     "serialNum": "WF-SHOW-0503",
+[2026-04-17 23:18:45]     "customerCode": "KAN0001"
+[2026-04-17 23:18:45]   }
+[2026-04-17 23:18:45] }
+[2026-04-17 23:18:45] [OK] workflow chain completed: statement=1003
+[2026-04-17 23:18:45] [MISSED] showcase delete REF-DEMO-MISSED-2001: removed=1
+[2026-04-17 23:18:45] [MISSED] showcase webhook/logs for key demo_p*** -> 0 record(s)
+[2026-04-17 23:18:45] [MISSED] key demo_p*** -> 0 record(s)
+[2026-04-17 23:18:45] [MISSED] showcase scan completed, total records=2
+[2026-04-17 23:19:14] [INFO] showcase data store initialized
+[2026-04-17 23:19:14] [INFO] 服务启动 (Showcase Demo)
+[2026-04-17 23:19:14] [INFO] API URL: https://demo.squad.example
+[2026-04-17 23:19:14] [INFO] Environment detection: showcase mode with local demo fixtures
+[2026-04-17 23:19:14] [INFO] Log file: D:\ProjectOfBPM\squadco_api\webhook_shower\log\squad_webhook_showcase_2026-04-13_2026-04-19.log
+[2026-04-17 23:19:14] [MISSED] starting showcase missed webhook scan
+[2026-04-17 23:19:14] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:19:14] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:19:14] [INFO] demo statement inserted: id=1001 reference=REF-DEMO-MISSED-1001
+[2026-04-17 23:19:14] [FORM] showcase form data:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:19:14]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:19:14]   "currency_name": "NGN",
+[2026-04-17 23:19:14]   "currency_code": "NGN",
+[2026-04-17 23:19:14]   "pay_bank_account": "30***21",
+[2026-04-17 23:19:14]   "payment_amount": "25000.0",
+[2026-04-17 23:19:14]   "foreign_cny_amount": "25000.0",
+[2026-04-17 23:19:14]   "remark": "fee charged 20.0",
+[2026-04-17 23:19:14]   "resume": "Normal Receipt",
+[2026-04-17 23:19:14]   "payment_type": "1",
+[2026-04-17 23:19:14]   "type": 0,
+[2026-04-17 23:19:14]   "account_balance": "0.0",
+[2026-04-17 23:19:14]   "pay_bank": "058",
+[2026-04-17 23:19:14]   "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:19:14]   "customer_code": "SOK0014",
+[2026-04-17 23:19:14]   "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:19:14]   "customer_area_code": "SOK",
+[2026-04-17 23:19:14]   "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:19:14]   "area_code": "SOK",
+[2026-04-17 23:19:14]   "area_name": "Lagos Mainland",
+[2026-04-17 23:19:14]   "subject_code": "110138",
+[2026-04-17 23:19:14]   "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:19:14]   "exchange_rate": "1.0"
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [WORKFLOW] showcase payload:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "zerocloud_data": {
+[2026-04-17 23:19:14]     "sd_payment_m": [
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:19:14]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:19:14]         "currency_name": "NGN",
+[2026-04-17 23:19:14]         "currency_code": "NGN",
+[2026-04-17 23:19:14]         "pay_bank_account": "30***21",
+[2026-04-17 23:19:14]         "payment_amount": "25000.0",
+[2026-04-17 23:19:14]         "foreign_cny_amount": "25000.0",
+[2026-04-17 23:19:14]         "remark": "fee charged 20.0",
+[2026-04-17 23:19:14]         "resume": "Normal Receipt",
+[2026-04-17 23:19:14]         "payment_type": "1",
+[2026-04-17 23:19:14]         "type": 0,
+[2026-04-17 23:19:14]         "account_balance": "0.0",
+[2026-04-17 23:19:14]         "pay_bank": "058",
+[2026-04-17 23:19:14]         "serial_number": "REF-DEMO-MISSED-1001",
+[2026-04-17 23:19:14]         "customer_code": "SOK0014",
+[2026-04-17 23:19:14]         "customer_name": "SOK-UZO TRADING",
+[2026-04-17 23:19:14]         "customer_area_code": "SOK",
+[2026-04-17 23:19:14]         "customer_area_name": "Lagos Mainland",
+[2026-04-17 23:19:14]         "area_code": "SOK",
+[2026-04-17 23:19:14]         "area_name": "Lagos Mainland",
+[2026-04-17 23:19:14]         "subject_code": "110138",
+[2026-04-17 23:19:14]         "subject_name": "GT BANK SHOWCASE COLLECTION - 30***21",
+[2026-04-17 23:19:14]         "exchange_rate": "1.0"
+[2026-04-17 23:19:14]       }
+[2026-04-17 23:19:14]     ],
+[2026-04-17 23:19:14]     "sd_payment_t1": [
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "user_name": "Showcase Treasury Lead",
+[2026-04-17 23:19:14]         "ou_role_code": "TREASURY_LEAD"
+[2026-04-17 23:19:14]       },
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "user_name": "Showcase Finance Manager",
+[2026-04-17 23:19:14]         "ou_role_code": "FINANCE_MANAGER"
+[2026-04-17 23:19:14]       }
+[2026-04-17 23:19:14]     ],
+[2026-04-17 23:19:14]     "sd_payment_t2": [
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "p_name": "General Accountant",
+[2026-04-17 23:19:14]         "p_account": "ACC-1001"
+[2026-04-17 23:19:14]       }
+[2026-04-17 23:19:14]     ]
+[2026-04-17 23:19:14]   }
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [WORKFLOW] showcase response:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "success": true,
+[2026-04-17 23:19:14]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:19:14]   "data": {
+[2026-04-17 23:19:14]     "instanceId": "8363fce8-cc90-4ba1-823a-a49d84558a06",
+[2026-04-17 23:19:14]     "serialNum": "WF-SHOW-0501",
+[2026-04-17 23:19:14]     "customerCode": "SOK0014"
+[2026-04-17 23:19:14]   }
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [FEE] showcase journal payload:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "InstanceId": "8363fce8-cc90-4ba1-823a-a49d84558a06",
+[2026-04-17 23:19:14]   "AliWorkCode": "WF-SHOW-0501-F",
+[2026-04-17 23:19:14]   "Memo": "Bank Charge - REF-DEMO-MISSED-1001",
+[2026-04-17 23:19:14]   "Lines": [
+[2026-04-17 23:19:14]     {
+[2026-04-17 23:19:14]       "AcctCode": "630001",
+[2026-04-17 23:19:14]       "Debit": "20.0",
+[2026-04-17 23:19:14]       "Credit": "0",
+[2026-04-17 23:19:14]       "ProfitCode": "SOK",
+[2026-04-17 23:19:14]       "U_CardCode": "SOK0014"
+[2026-04-17 23:19:14]     },
+[2026-04-17 23:19:14]     {
+[2026-04-17 23:19:14]       "AcctCode": "110138",
+[2026-04-17 23:19:14]       "Debit": "0",
+[2026-04-17 23:19:14]       "Credit": "20.0",
+[2026-04-17 23:19:14]       "ProfitCode": "SOK",
+[2026-04-17 23:19:14]       "U_CardCode": "SOK0014"
+[2026-04-17 23:19:14]     }
+[2026-04-17 23:19:14]   ]
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [OK] workflow chain completed: statement=1001
+[2026-04-17 23:19:14] [MISSED] showcase delete REF-DEMO-MISSED-1001: removed=1
+[2026-04-17 23:19:14] [MISSED] showcase webhook/logs for key demo_p*** -> 1 record(s)
+[2026-04-17 23:19:14] [MISSED] key demo_p*** -> 1 record(s)
+[2026-04-17 23:19:14] [INFO] demo statement inserted: id=1002 reference=REF-DEMO-MISSED-2001
+[2026-04-17 23:19:14] [FORM] showcase form data:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:19:14]   "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:19:14]   "currency_name": "NGN",
+[2026-04-17 23:19:14]   "currency_code": "NGN",
+[2026-04-17 23:19:14]   "pay_bank_account": "30***57",
+[2026-04-17 23:19:14]   "payment_amount": "8100.0",
+[2026-04-17 23:19:14]   "foreign_cny_amount": "8100.0",
+[2026-04-17 23:19:14]   "remark": "",
+[2026-04-17 23:19:14]   "resume": "Normal Receipt",
+[2026-04-17 23:19:14]   "payment_type": "1",
+[2026-04-17 23:19:14]   "type": 0,
+[2026-04-17 23:19:14]   "account_balance": "0.0",
+[2026-04-17 23:19:14]   "pay_bank": "058",
+[2026-04-17 23:19:14]   "serial_number": "REF-DEMO-MISSED-2001",
+[2026-04-17 23:19:14]   "customer_code": "KAN0001",
+[2026-04-17 23:19:14]   "customer_name": "KAN-ALPHA FARM PRODUCE",
+[2026-04-17 23:19:14]   "customer_area_code": "KAN",
+[2026-04-17 23:19:14]   "customer_area_name": "Kano Industrial Layout",
+[2026-04-17 23:19:14]   "area_code": "KAN",
+[2026-04-17 23:19:14]   "area_name": "Kano Industrial Layout",
+[2026-04-17 23:19:14]   "subject_code": "110245",
+[2026-04-17 23:19:14]   "subject_name": "ZENITH SHOWCASE COLLECTION - 30***57",
+[2026-04-17 23:19:14]   "exchange_rate": "1.0"
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [WORKFLOW] showcase payload:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "zerocloud_data": {
+[2026-04-17 23:19:14]     "sd_payment_m": [
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "create_time": "2026-04-17 00:00:00",
+[2026-04-17 23:19:14]         "payment_date": "2026-04-16 00:00:00",
+[2026-04-17 23:19:14]         "currency_name": "NGN",
+[2026-04-17 23:19:14]         "currency_code": "NGN",
+[2026-04-17 23:19:14]         "pay_bank_account": "30***57",
+[2026-04-17 23:19:14]         "payment_amount": "8100.0",
+[2026-04-17 23:19:14]         "foreign_cny_amount": "8100.0",
+[2026-04-17 23:19:14]         "remark": "",
+[2026-04-17 23:19:14]         "resume": "Normal Receipt",
+[2026-04-17 23:19:14]         "payment_type": "1",
+[2026-04-17 23:19:14]         "type": 0,
+[2026-04-17 23:19:14]         "account_balance": "0.0",
+[2026-04-17 23:19:14]         "pay_bank": "058",
+[2026-04-17 23:19:14]         "serial_number": "REF-DEMO-MISSED-2001",
+[2026-04-17 23:19:14]         "customer_code": "KAN0001",
+[2026-04-17 23:19:14]         "customer_name": "KAN-ALPHA FARM PRODUCE",
+[2026-04-17 23:19:14]         "customer_area_code": "KAN",
+[2026-04-17 23:19:14]         "customer_area_name": "Kano Industrial Layout",
+[2026-04-17 23:19:14]         "area_code": "KAN",
+[2026-04-17 23:19:14]         "area_name": "Kano Industrial Layout",
+[2026-04-17 23:19:14]         "subject_code": "110245",
+[2026-04-17 23:19:14]         "subject_name": "ZENITH SHOWCASE COLLECTION - 30***57",
+[2026-04-17 23:19:14]         "exchange_rate": "1.0"
+[2026-04-17 23:19:14]       }
+[2026-04-17 23:19:14]     ],
+[2026-04-17 23:19:14]     "sd_payment_t1": [
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "user_name": "Regional Controller",
+[2026-04-17 23:19:14]         "ou_role_code": "REGIONAL_CONTROLLER"
+[2026-04-17 23:19:14]       }
+[2026-04-17 23:19:14]     ],
+[2026-04-17 23:19:14]     "sd_payment_t2": [
+[2026-04-17 23:19:14]       {
+[2026-04-17 23:19:14]         "p_name": "Receivables Accountant",
+[2026-04-17 23:19:14]         "p_account": "ACC-2042"
+[2026-04-17 23:19:14]       }
+[2026-04-17 23:19:14]     ]
+[2026-04-17 23:19:14]   }
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [WORKFLOW] showcase response:
+[2026-04-17 23:19:14] {
+[2026-04-17 23:19:14]   "success": true,
+[2026-04-17 23:19:14]   "message": "Workflow created in showcase mode",
+[2026-04-17 23:19:14]   "data": {
+[2026-04-17 23:19:14]     "instanceId": "3713794c-c6f7-4a13-bf46-7f97a5f791d6",
+[2026-04-17 23:19:14]     "serialNum": "WF-SHOW-0502",
+[2026-04-17 23:19:14]     "customerCode": "KAN0001"
+[2026-04-17 23:19:14]   }
+[2026-04-17 23:19:14] }
+[2026-04-17 23:19:14] [OK] workflow chain completed: statement=1002
+[2026-04-17 23:19:14] [MISSED] showcase delete REF-DEMO-MISSED-2001: removed=1
+[2026-04-17 23:19:14] [MISSED] showcase webhook/logs for key demo_p*** -> 0 record(s)
+[2026-04-17 23:19:14] [MISSED] key demo_p*** -> 0 record(s)
+[2026-04-17 23:19:14] [MISSED] showcase scan completed, total records=2
+[2026-04-17 23:19:14] [INFO] showcase data store closed
